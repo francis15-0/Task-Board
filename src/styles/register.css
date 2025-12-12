@@ -27,6 +27,10 @@ form{
     align-items: center;
     gap: 5px;
 }
+.nav-link{
+    text-decoration: none;
+    color: aqua;
+}
 
 .register-btn {
   padding: 12px;
@@ -54,6 +58,7 @@ input{
   font-size: 15px;
   color: black;
   transition: 0.2s ease;
+  margin-bottom: 1em;
 }
 
 form input::placeholder {
